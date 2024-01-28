@@ -1,4 +1,5 @@
 In today's world, connecting and holding meetings have become simpler thanks to virtual meetings. With just a computer or phone connected to the internet, you can brainstorm with colleagues, meet partners, regardless of geographical distances. However, online interactions sometimes struggle with awkward "silences." Let's explore some simple mini-games that effectively break the ice in virtual meetings.
+
 ![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQOzcqSwZNIdZWJjiVxDq1F7OPS7ey0k7zzf2B-VonXPxfSyIN)
 
 ## What is a Virtual Meeting?
@@ -42,6 +43,7 @@ To make the games more lively and fun, consider using interactive apps like AhaS
 This game will help players connect and learn more about each other. To play, simply invite team members to take turns presenting their three statements – two falsehoods and one truth with a creative spin. Remember to encourage the team to decipher which statement is genuine. As participants listen to these captivating revelations, they embark on the enjoyable challenge of deducing the authentic truth. The outcome is an atmosphere filled with laughter, camaraderie, and strengthened connections. 
 
 This game is a fantastic 5 minute games icebreaker to the category of fun games for virtual meetings.
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqiODDx-PChwX-PNQauGsHziqV2B0xy17AOfcSXW9sL7to2HAS)
 
 **3. Virtual Background Show & Tell**
